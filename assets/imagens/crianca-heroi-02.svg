@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fbcfe8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+    <linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <path d="m62 110 17-39 16 39 42-11-24 36 34 28-43 2-5 43-25-35-36 24 14-41-39-19 42-6zM395 315l14-31 13 31 34-8-19 28 28 22-34 2-4 34-20-28-29 20 11-33-31-16 34-5z" fill="#fff" opacity=".65"/>
+  <path d="M76 512c12-105 78-153 180-153s168 48 180 153" fill="url(#shirt)" stroke="#111827" stroke-width="12"/>
+  <path d="M225 348h62l22 92-53 45-53-45z" fill="#d69a72"/>
+  <ellipse cx="256" cy="224" rx="128" ry="145" fill="#d69a72" stroke="#111827" stroke-width="12"/>
+  <path d="M128 200c-3-89 46-151 130-151 80 0 125 48 128 134-28 5-56-2-78-21 0 0 16 30 38 39-60 12-110-4-142-41-19 28-44 42-76 40z" fill="#30201e" stroke="#111827" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M173 177q-29 13-38 49M207 156q-37 14-48 42M254 146q-34 10-45 38M304 151q-29 13-39 36M348 171q-25 12-34 33" fill="none" stroke="#49302b" stroke-width="13" stroke-linecap="round"/>
+  <path d="M183 226q27-19 54 0M275 226q27-19 54 0" fill="none" stroke="#111827" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="210" cy="247" rx="10" ry="14" fill="#111827"/><ellipse cx="302" cy="247" rx="10" ry="14" fill="#111827"/>
+  <path d="M255 250q-13 30 5 35" fill="none" stroke="#a56c4c" stroke-width="8" stroke-linecap="round"/>
+  <path d="M212 308q44 38 88 0-7 56-44 56-37 0-44-56z" fill="#fff" stroke="#111827" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M212 311q44 18 88 0" fill="none" stroke="#111827" stroke-width="8" stroke-linecap="round"/>
+  <path d="m221 414 35-24 35 24-35 28z" fill="#facc15" stroke="#111827" stroke-width="9" stroke-linejoin="round"/>
+</svg>
