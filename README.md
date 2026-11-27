@@ -1,5 +1,7 @@
 # Convite Digital Interativo — Lucas no Aranhaverso (5 Anos)
 
+🔗 **Demo ao vivo:** [demo-festa-infantil.vercel.app](https://demo-festa-infantil.vercel.app)
+
 Convite digital interativo **mobile-first** com estética de quadrinhos (HQ), desenvolvido para festas infantis temáticas.
 
 ## ✨ Funcionalidades
