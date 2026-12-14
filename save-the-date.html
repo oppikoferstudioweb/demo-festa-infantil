@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#070B14">
+  <title>Save the Date • Lucas 5 Anos no Aranhaverso</title>
+  <meta name="description" content="Convocação Especial: Guarde a data de Sábado, 20 de Novembro de 2027 para os 5 anos do Lucas no Aranhaverso!">
+
+  <!-- Open Graph / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://demo-festa-infantil.vercel.app/save-the-date.html">
+  <meta property="og:title" content="Save the Date • Lucas 5 Anos no Aranhaverso">
+  <meta property="og:description" content="Guarde essa data: Sábado, 20 de Novembro de 2027 às 16h30. Em breve enviaremos o convite oficial da missão!">
+  <meta property="og:image" content="https://demo-festa-infantil.vercel.app/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23B91C1C' stroke='%23000' stroke-width='4'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle'%3E%F0%9F%95%B7%EF%B8%8F%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Luckiest+Guy&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            spidey: {
+              red: '#B91C1C',
+              redBright: '#DC2626',
+              blue: '#0F2E6B',
+              blueBright: '#1D4ED8',
+              dark: '#070B14',
+              yellow: '#FACC15',
+              paper: '#FFFFFF'
+            }
+          },
+          fontFamily: {
+            comic: ['Bangers', 'cursive'],
+            hero: ['Luckiest Guy', 'cursive'],
+            sans: ['Montserrat', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html, body {
+      background-color: #070B14;
+      color: #FFFFFF;
+      font-family: 'Montserrat', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .city-grid {
+      background-color: #070B14;
+      background-image:
+        radial-gradient(circle at 50% 15%, rgba(220, 38, 38, 0.24) 0%, transparent 60%),
+        radial-gradient(circle at 100% 70%, rgba(29, 78, 216, 0.24) 0%, transparent 50%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+    }
+
+    .comic-card {
+      border: 4px solid #000000;
+      box-shadow: 6px 6px 0px #000000;
+    }
+
+    .comic-btn {
+      border: 3px solid #000000;
+      border-bottom: 5px solid #000000;
+      transition: transform 0.1s ease, border-bottom-width 0.1s ease;
+    }
+
+    .comic-btn:active {
+      transform: translateY(2px);
+      border-bottom-width: 3px;
+    }
+
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="city-grid min-h-[100dvh] text-white">
+  <main class="mx-auto flex min-h-[100dvh] max-w-md items-center justify-center px-3.5 py-3">
+    <section class="comic-card relative mt-6 w-full rounded-3xl bg-gradient-to-b from-spidey-blue via-slate-900 to-spidey-dark p-4 pt-9 text-center">
+      <!-- Homem-Aranha agachado compacto no topo (sem gerar scroll em telas menores) -->
+      <div class="pointer-events-none absolute -top-11 left-1/2 h-20 w-28 -translate-x-1/2">
+        <img src="assets/imagens/homem-aranha-agachado.png"
+             alt="Homem-Aranha no Save the Date do Lucas"
+             class="h-full w-full object-contain filter drop-shadow-[0_6px_10px_rgba(0,0,0,0.85)]">
+      </div>
+
+      <span class="inline-block rounded-full border-2 border-black bg-spidey-yellow px-3 py-0.5 font-hero text-[10px] uppercase tracking-wider text-black shadow-sm">
+        SAVE THE DATE • CONVOCAÇÃO ESPECIAL
+      </span>
+
+      <!-- Foto compacta do Lucas -->
+      <div class="relative mx-auto mt-2.5 h-24 w-24 overflow-hidden rounded-2xl border-[3px] border-spidey-yellow bg-slate-800 shadow-lg">
+        <img src="assets/imagens/foto-principal-crianca.jpg"
+             alt="Lucas — 5 Anos no Aranhaverso"
+             class="h-full w-full object-cover object-top">
+      </div>
+
+      <p id="std-guest" class="mt-2.5 font-comic text-[11px] uppercase tracking-[0.18em] text-spidey-yellow">
+        GUARDE ESSA DATA PARA A MISSÃO!
+      </p>
+
+      <h1 class="mt-0.5 font-hero text-3xl leading-none text-white drop-shadow-[3px_3px_0px_#B91C1C]">
+        LUCAS <span class="text-spidey-yellow drop-shadow-[3px_3px_0px_#000]">5 ANOS!</span>
+      </h1>
+
+      <!-- Data em destaque -->
+      <div class="mt-2.5 rounded-2xl border-[3px] border-spidey-yellow bg-black/90 px-3 py-2">
+        <span class="block font-hero text-sm tracking-wider text-spidey-yellow">SÁBADO • 20 DE NOVEMBRO DE 2027</span>
+        <span class="mt-0.5 block font-comic text-[11px] tracking-wider text-white">A PARTIR DAS 16H30 • SÃO PAULO, SP</span>
+      </div>
+
+      <!-- Contagem Regressiva -->
+      <div class="mt-2.5 grid grid-cols-3 gap-2 font-hero text-black">
+        <div class="rounded-xl border-[3px] border-black bg-white px-2 py-2 text-center">
+          <span id="std-days" class="block text-xl leading-none text-spidey-red tabular-nums">--</span>
+          <span class="mt-0.5 block font-comic text-[10px] uppercase text-black">Dias</span>
+        </div>
+        <div class="rounded-xl border-[3px] border-black bg-white px-2 py-2 text-center">
+          <span id="std-hours" class="block text-xl leading-none text-spidey-red tabular-nums">--</span>
+          <span class="mt-0.5 block font-comic text-[10px] uppercase text-black">Horas</span>
+        </div>
+        <div class="rounded-xl border-[3px] border-black bg-white px-2 py-2 text-center">
+          <span id="std-mins" class="block text-xl leading-none text-spidey-red tabular-nums">--</span>
+          <span class="mt-0.5 block font-comic text-[10px] uppercase text-black">Min</span>
+        </div>
+      </div>
+
+      <!-- Salvar na Agenda (Google Agenda com Intent Android + Calendário iPhone) -->
+      <div class="mt-3 grid grid-cols-2 gap-2">
+        <a id="std-google-cal" href="#" target="_blank" rel="noopener noreferrer"
+           class="comic-btn flex items-center justify-center gap-1.5 rounded-xl bg-spidey-yellow py-2.5 font-hero text-[11px] uppercase text-black hover:bg-yellow-400">
+          <i class="fa-regular fa-calendar-plus text-xs"></i>
+          <span>Google Agenda</span>
+        </a>
+        <button type="button" onclick="baixarCalendarioStd()"
+                class="comic-btn flex cursor-pointer items-center justify-center gap-1.5 rounded-xl bg-spidey-red py-2.5 font-hero text-[11px] uppercase text-white hover:bg-red-700">
+          <i class="fa-brands fa-apple text-sm"></i>
+          <span>Calendário iPhone</span>
+        </button>
+      </div>
+
+      <p class="mt-3 border-t border-white/15 pt-2.5 font-sans text-[10px] font-semibold leading-snug text-slate-300">
+        Em breve enviaremos o convite oficial completo com o quartel-general e os detalhes da festa!
+      </p>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const guest = (params.get("convidado") || params.get("nome") || "").trim().replace(/[<>]/g, "");
+      if (guest) {
+        const el = document.getElementById("std-guest");
+        if (el) el.textContent = guest.toUpperCase() + ", GUARDE ESSA DATA!";
+      }
+
+      const target = new Date("2027-11-20T16:30:00-03:00").getTime();
+      function tick() {
+        const diff = Math.max(0, target - Date.now());
+        document.getElementById("std-days").textContent = String(Math.floor(diff / 86400000)).padStart(2, "0");
+        document.getElementById("std-hours").textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, "0");
+        document.getElementById("std-mins").textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, "0");
+      }
+      tick();
+      setInterval(tick, 30000);
+
+      const titulo = "Save the Date — Lucas 5 Anos (Aranhaverso)";
+      const detalhes = "Guarde essa data! Em breve enviaremos o convite oficial completo da festa do Lucas.";
+      const local = "São Paulo, SP";
+      const query =
+        "action=TEMPLATE" +
+        "&text=" + encodeURIComponent(titulo) +
+        "&dates=20271120T193000Z/20271120T233000Z" +
+        "&details=" + encodeURIComponent(detalhes) +
+        "&location=" + encodeURIComponent(local);
+      const webUrl = "https://calendar.google.com/calendar/render?" + query;
+      const gBtn = document.getElementById("std-google-cal");
+      if (/Android/i.test(navigator.userAgent)) {
+        gBtn.href = "intent://calendar.google.com/calendar/render?" + query + "#Intent;scheme=https;package=com.google.android.calendar;S.browser_fallback_url=" + encodeURIComponent(webUrl) + ";end";
+        gBtn.removeAttribute("target");
+      } else {
+        gBtn.href = webUrl;
+      }
+    })();
+
+    function baixarCalendarioStd() {
+      const ics = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Oppikofer Studio Web//Lucas 5 Anos Save the Date//PT",
+        "BEGIN:VEVENT",
+        "UID:lucas-5-anos-std-2027@oppikoferstudioweb",
+        "DTSTAMP:20261214T120000Z",
+        "DTSTART:20271120T193000Z",
+        "DTEND:20271120T233000Z",
+        "SUMMARY:Save the Date — Lucas 5 Anos (Aranhaverso)",
+        "DESCRIPTION:Guarde essa data! Em breve enviaremos o convite oficial completo da festa do Lucas.",
+        "LOCATION:São Paulo, SP",
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+      const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "save-the-date-lucas-5-anos.ics";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+  </script>
+</body>
+</html>
